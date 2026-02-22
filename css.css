@@ -1,0 +1,169 @@
+   @import url(
+    'https://fonts.googleapis.com/css2?family=poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,100;0,200;0,300;,;0,400;0,500;0,600;0,700;0,800;0,900&display=swap');
+
+   
+
+   *{
+
+    font-family:  'poppins', sans-serif;
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    }
+
+   header {
+       background-color:rgb(88, 39, 180) ;
+       width: 100%;
+       position: fixed;
+       z-index: 999;
+       display: flex;
+       justify-content: space-between;
+       align-items:center ;
+       padding: 15px 5px;
+       border-radius:10px ;
+     
+   }
+   .logo{
+
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+    font-weight: 750;
+    font-size: 1em;
+   }
+
+   .btngan{
+
+    display: flex;
+   }  
+   .irr img{
+
+    border-radius: 20px;
+   }
+
+
+
+   .navigation a{
+       color: rgb(255, 255, 255);
+       text-decoration: none;
+       font-size: 0.8em;
+       font-weight: 750;
+       padding-left: 10px;
+   }
+   .navigation a:hover{color:#1ce6d5 ;}
+
+
+   section {
+       
+       padding:50px 0px;
+
+      
+   }
+   .main {
+       background-color: #2386fe: 
+       width: 100%;
+       min-height: 50vh;       
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+   }
+
+   .boor {
+       background-color: rgb(88, 39, 180);
+
+
+
+   }
+
+   .title{
+
+       display: flex;
+       justify-content: center;
+       width: 100%;
+       color: rgb(255, 255, 255);
+   }
+
+   .FREE-HACKING {
+
+    background-color: rgb(88, 39, 180));
+   }
+
+
+   .project-img{
+       display: flex;
+       justify-content: center;
+       
+     
+       min-height: 6em;
+
+
+   }
+   .project-img img{
+
+    margin: 6px;
+
+    border-radius: 30px;
+   }
+   .project-img li img {
+       border-radius: 15px;
+       background-color: rgba(133, 133, 133, 0.2);
+       backdrop-filter: blur(4px);
+       padding: 1.5rem ;
+       transition: transform 0.2s;
+
+   }
+   .project-img li:hover {
+       transform: scale(1.5); 
+    }
+
+    .أسلحة{
+        background-color: rgb(88, 39, 180);
+
+
+    }
+
+
+   .title2 {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    color: rgb(255, 255, 255);
+
+
+
+
+   }
+   .sex{
+      background-color: rgb(88, 39, 180);
+
+   }
+   .title3{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    color: rgb(255, 255, 255);
+
+
+
+   }
+   footer{
+       display: flex;
+       justify-content: left;
+       background-color: rgb(88, 39, 180);
+
+
+   }
+
+
+
+
+
+   
+
+
+
+
+
+
